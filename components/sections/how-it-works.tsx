@@ -43,7 +43,7 @@ export default function HowItWorks() {
 
         <div className="relative">
           {/* Desktop connector line */}
-          <div className="hidden lg:block absolute top-1/3 left-0 right-0 h-1 bg-gradient-to-r from-primary via-primary-light to-primary transform -translate-y-1/2" />
+          <div className="hidden lg:block absolute top-1/3 left-0 right-0 h-1 bg-primary transform -translate-y-1/2" />
 
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
             {steps.map((step, index) => (
@@ -51,7 +51,7 @@ export default function HowItWorks() {
                 {/* Step circle */}
                 <div className="mb-8 flex justify-center">
                   <div className="relative">
-                    <div className="h-20 w-20 rounded-full bg-gradient-to-br from-primary to-primary-light flex items-center justify-center text-white font-bold text-3xl shadow-xl shadow-primary/40 transform hover:scale-110 transition-transform duration-300">
+                    <div className="h-20 w-20 rounded-full flex items-center justify-center text-white font-bold text-3xl shadow-xl shadow-primary/40 transform hover:scale-110 transition-transform duration-300" style={{ background: 'linear-gradient(135deg, oklch(0.35 0.15 264.35), oklch(0.28 0.18 264.35))' }}>
                       {step.number}
                     </div>
                   </div>
@@ -84,7 +84,7 @@ export default function HowItWorks() {
         </div>
 
         {/* Bottom CTA */}
-        <div className="mt-16 rounded-2xl bg-gradient-to-r from-primary to-primary-light text-white p-8 sm:p-12 text-center">
+        <div className="mt-16 rounded-2xl text-white p-8 sm:p-12 text-center" style={{ background: 'linear-gradient(135deg, oklch(0.35 0.15 264.35), oklch(0.28 0.18 264.35))' }}>
           <h3 className="text-2xl sm:text-3xl font-bold mb-3">
             Ready to Hire Your First Remote Professional?
           </h3>

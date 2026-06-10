@@ -82,12 +82,12 @@ export default function Benefits() {
         </div>
 
         {/* Bottom stats section */}
-        <div className="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-8 rounded-xl bg-gradient-to-r from-primary to-primary-light p-12 text-white">
+        <div className="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-8 rounded-xl bg-primary p-12 text-white" style={{ background: 'linear-gradient(135deg, oklch(0.35 0.15 264.35), oklch(0.28 0.18 264.35))' }}>
           <div className="text-center">
             <p className="text-4xl font-bold mb-2">10,000+</p>
             <p className="text-sm text-white/90">Total Hours Served</p>
           </div>
-          <div className="text-center border-l border-r border-white/20">
+          <div className="text-center sm:border-l sm:border-r border-white/20">
             <p className="text-4xl font-bold mb-2">98%</p>
             <p className="text-sm text-white/90">Client Satisfaction Rate</p>
           </div>

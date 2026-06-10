@@ -2,7 +2,7 @@
 
 export default function FinalCTA() {
   return (
-    <section className="relative bg-gradient-to-r from-primary to-primary-light text-white py-20 sm:py-28 overflow-hidden">
+    <section className="relative text-white py-20 sm:py-28 overflow-hidden" style={{ background: 'linear-gradient(135deg, oklch(0.35 0.15 264.35), oklch(0.28 0.18 264.35))' }}>
       {/* Decorative elements */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute -top-20 -right-20 w-96 h-96 rounded-full bg-accent/10 blur-3xl" />

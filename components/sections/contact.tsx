@@ -95,7 +95,7 @@ export default function Contact() {
                 </div>
               </div>
 
-              <div className="rounded-xl bg-gradient-to-br from-primary to-primary-light p-8 text-white">
+              <div className="rounded-xl p-8 text-white" style={{ background: 'linear-gradient(135deg, oklch(0.35 0.15 264.35), oklch(0.28 0.18 264.35))' }}>
                 <h4 className="font-semibold mb-2">Quick Response</h4>
                 <p className="text-sm text-white/90">
                   Our team typically responds within 2 hours during business hours
